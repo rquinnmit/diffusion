@@ -132,7 +132,7 @@ Safari; the memory note on the Safari testbed says how.
 
 `docs/` and `.playwright-mcp/` are gitignored. Pages serves
 whatever is in the branch, so tracking them would publish planning artifacts at
-diffusiondj.com/docs/. This file lives at `.claude/CLAUDE.md` and there is no
+diffusiondj.com/docs/. This file lives at `.agents/AGENTS.md` and there is no
 `.nojekyll` for the same reason: Jekyll's pass is what keeps dot-directories
 off the site (verified 2026-09-07 that with `.nojekyll` present Pages served
 them; only `.github/` stays withheld). Keep the repository without a

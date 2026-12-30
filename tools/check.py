@@ -3,7 +3,7 @@
 
 The site has no build and no test suite; what it has is a handful of rules
 that hold the hand-written files together, most of them written down in
-CLAUDE.md and enforced until now by memory. This script reads index.html and
+.agents/AGENTS.md and enforced until now by memory. This script reads index.html and
 css/site.css with the standard library only and reports every rule it finds
 broken, with a line number where one exists. It exits 1 on any finding so a
 shell can gate on it.
@@ -29,7 +29,7 @@ Rules checked
 - In the stylesheet, a selector's max-width blocks appear in descending
   order, and every hex colour is the value of a token (a custom property).
 - CNAME names the domain and there is no .nojekyll (without Jekyll, Pages
-  would serve .claude/CLAUDE.md).
+  would serve .agents/AGENTS.md).
 """
 from __future__ import annotations
 
@@ -304,7 +304,7 @@ def check_repo_files() -> None:
     if not cname.is_file() or cname.read_text().strip() != DOMAIN:
         flag("CNAME", f"must contain exactly {DOMAIN}")
     if (ROOT / ".nojekyll").is_file():
-        flag(".nojekyll", "must not exist: without Jekyll, Pages serves .claude/CLAUDE.md")
+        flag(".nojekyll", "must not exist: without Jekyll, Pages serves .agents/AGENTS.md")
 
 
 def main() -> int:

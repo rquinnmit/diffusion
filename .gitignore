@@ -2,9 +2,9 @@ docs/
 .DS_Store
 .playwright-mcp/
 
-# Claude Code instructions live at .claude/CLAUDE.md, not the repo root. Pages
-# serves whatever is in the branch, so a root CLAUDE.md gets published at
-# diffusiondj.com/CLAUDE.md — dot-directories are not served.
+# Agent instructions live at .agents/AGENTS.md, not the repo root. Pages
+# serves whatever is in the branch, so a root CLAUDE.md or AGENTS.md gets published at
+# diffusiondj.com/ — dot-directories are not served.
 /CLAUDE.md
 
 # Codex reads this from disk; committing it would publish it at the site root

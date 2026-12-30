@@ -5,7 +5,7 @@ Quinn's DJ work as Diffusion. Hand-written HTML, CSS and JavaScript, no
 build step, served by GitHub Pages straight from `main`.
 
 This file explains how the pieces fit and how to make the routine edits.
-`.claude/CLAUDE.md` records the design decisions and the rules behind them;
+`.agents/AGENTS.md` records the design decisions and the rules behind them;
 read it before changing how anything looks or behaves.
 
 ## Layout
